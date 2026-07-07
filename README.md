@@ -1,6 +1,6 @@
-🎓 Sandevistan: The Automated Class Attendee
+🎓  The Automated Class Attendee
 
-Sandevistan is an automated agent built to handle the struggle of 8:00 AM online classes. It monitors your WhatsApp messages for meeting links, joins the class on your behalf (with mic and camera off), and then blasts an urgent notification to your phone so you can wake up and take over.
+Class bot is an automated agent built to handle the struggle of 8:00 AM online classes. It monitors your WhatsApp messages for meeting links, joins the class on your behalf (with mic and camera off), and then blasts an urgent notification to your phone so you can wake up and take over.
 # How it Works
 
     Monitor: Evolution API (Docker) connects to WhatsApp and forwards messages to n8n.
